@@ -1,0 +1,21 @@
+CASA - Compras (PWA)
+
+Publicar en GitHub Pages
+1. github.com > + > New repository > nombre "casa" > Public > Create repository.
+2. "uploading an existing file" (o Add file > Upload files): arrastra TODOS los archivos y la carpeta "vendor" > Commit changes.
+3. Settings > Pages > Source: Deploy from a branch > Branch: main, / (root) > Save.
+4. Espera 1-2 minutos y abre https://TU_USUARIO.github.io/casa/
+
+Instalar en iPhone
+Safari > abrir la URL > Compartir > Añadir a pantalla de inicio.
+
+Datos
+Se guardan solo en el dispositivo. Haz copias: Ajustes (rueda) > Exportar.
+El repositorio publica solo el código, no tus datos.
+
+Tickets
+Boton "Ticket": elige PDF o fotos, revisa las lineas y guarda.
+La lectura se hace en el movil; el ticket no se envia a ningun servidor.
+La primera vez necesita conexion para cargar el lector (unos MB).
+
+Actualizar desde la v1: Add file > Upload files > arrastrar todo > Commit changes.

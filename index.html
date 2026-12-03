@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CASA · Compras</title>
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CASA">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+:root{--a:#0b6bcb;--bg:#f5f7f9;--l:#e2e7ec;--m:#667380}
+*{box-sizing:border-box}
+body{margin:0;font:16px -apple-system,system-ui,sans-serif;background:var(--bg);color:#16202a}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--l);padding:calc(env(safe-area-inset-top) + 10px) 14px 10px;display:flex;align-items:center;gap:8px;z-index:2}
+header h1{font-size:19px;margin:0;flex:1}
+main{padding:12px 12px 100px;max-width:700px;margin:auto}
+nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--l);display:flex;padding-bottom:env(safe-area-inset-bottom);z-index:2}
+nav button{flex:1;border:0;background:none;padding:8px 0;font-size:11px;color:var(--m)}
+nav button span{display:block;font-size:22px}
+nav button.on{color:var(--a);font-weight:600}
+button,input,select,textarea{font:inherit;font-size:16px}
+.b{background:var(--a);color:#fff;border:0;border-radius:10px;padding:10px 14px}
+.s{background:#fff;color:var(--a);border:1px solid var(--a);border-radius:10px;padding:9px 12px}
+.d{color:#b3261e;border-color:#b3261e}
+input,select,textarea{width:100%;padding:10px;border:1px solid var(--l);border-radius:10px;background:#fff;color:inherit}
+label{display:block;font-size:13px;color:var(--m);margin:10px 0 4px}
+.row{display:flex;gap:8px;margin:8px 0;align-items:center}
+.row>.g{flex:1;min-width:0}
+.card{background:#fff;border:1px solid var(--l);border-radius:12px;padding:10px;margin:8px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:8px}
+.grid .card{margin:0;cursor:pointer}
+.ph{width:100%;aspect-ratio:1;object-fit:contain;border-radius:8px;background:#eef1f4;display:flex;align-items:center;justify-content:center;font-size:40px}
+.th{width:52px;height:52px;flex:none;font-size:24px}
+.pr{font-weight:700;font-size:18px}
+.m{color:var(--m);font-size:13px}
+.done .g{opacity:.45;text-decoration:line-through}
+.chk{width:26px;height:26px;flex:none}
+.bar{height:8px;background:var(--a);border-radius:4px;margin-top:4px}
+dialog{border:0;border-radius:14px;width:min(560px,96vw);max-height:90vh;padding:14px}
+dialog::backdrop{background:#0007}
+dialog h2{margin:0 0 8px;font-size:18px}
+#reader{width:100%;min-height:40px}
+.empty{text-align:center;color:var(--m);padding:36px 12px}
+</style>
+</head>
+<body>
+<header><h1 id="title"></h1><button class="s" id="tkBtn">🧾 Ticket</button><button class="s" id="scanBtn" aria-label="Escanear código">▥ Código</button><button class="s" id="cfgBtn" aria-label="Ajustes">⚙</button></header>
+<main id="main"></main>
+<nav id="nav"></nav>
+<dialog id="dlg"></dialog>
+<script src="html5-qrcode.min.js"></script>
+<script src="ticket.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
